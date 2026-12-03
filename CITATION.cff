@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "醫方內外集（RB00001162） / Ihō naigaishū: Transcription Dataset",
+  "title": "醫方內外集(京都大學 RB00001162,寫本)轉錄 / Ihō naigaishū: Transcription",
   "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
   "version": "0.1.0",
   "authors": [
@@ -17,7 +17,12 @@
   "repository-code": "https://github.com/poplolioi11/iho-naigai-shu",
   "abstract": "Ihō naigaishū is a manuscript collection of medical prescriptions held in the Fujikawa Collection at Kyoto University (RB00001162). It records historical medical conditions, ingredients, and quantities in entries for decoctions, pills, and topical preparations. Katakana appears alongside literary Chinese, with more extended Japanese passages near the end. Some opening prescriptions also appear in Waike zhengzong. The manuscript preserves its own sequence, abridgments, and mixed writing, offering material for studying Japanese prescription collections and the transmission of Chinese medical knowledge. The dataset maps to 44 official images, including 39 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The AI-reviewed edition records 272 unresolved comparison items in the primary review. Full human collation is outstanding.",
   "keywords": [
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
+    "History of Japanese Medicine",
+    "歷史方藥",
+    "Historical Prescriptions",
     "漢文醫書",
     "醫方抄本",
     "古籍寫本",
@@ -30,7 +35,20 @@
     "medical knowledge transmission",
     "Japanese katakana",
     "manuscript transcription",
-    "TEI"
+    "TEI",
+    "藥學",
+    "Pharmacy",
+    "處方",
+    "Prescriptions",
+    "日本醫學",
+    "Japanese medicine",
+    "Medical manuscripts",
+    "醫學寫本",
+    "Medical prescriptions",
+    "醫方",
+    "History of pharmacy",
+    "藥學史",
+    "Katakana"
   ],
   "doi": "10.5281/zenodo.24531869",
   "identifiers": [
