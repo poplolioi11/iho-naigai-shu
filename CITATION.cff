@@ -1,9 +1,5 @@
 {
-  "cff-version": "1.2.0",
-  "type": "dataset",
-  "title": "醫方內外集(京都大學 RB00001162,寫本)轉錄 / Ihō naigaishū: Transcription",
-  "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
-  "version": "0.1.0",
+  "abstract": "Ihō naigaishū is held by the Fujikawa Collection of Kyoto University Library (RB00001162). This Japanese manuscript records historical symptoms and prescriptions in internal and external medicine. Diagram labels and marginal notes document how medical texts were organised and used. This AI-assisted edition covers all 44 source images with 807 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,50 +8,49 @@
       "website": "https://github.com/poplolioi11"
     }
   ],
-  "date-released": "2026-11-25",
-  "url": "https://github.com/poplolioi11/iho-naigai-shu/releases/tag/v0.1.0",
-  "repository-code": "https://github.com/poplolioi11/iho-naigai-shu",
-  "abstract": "Ihō naigaishū is a manuscript collection of medical prescriptions held in the Fujikawa Collection at Kyoto University (RB00001162). It records historical medical conditions, ingredients, and quantities in entries for decoctions, pills, and topical preparations. Katakana appears alongside literary Chinese, with more extended Japanese passages near the end. Some opening prescriptions also appear in Waike zhengzong. The manuscript preserves its own sequence, abridgments, and mixed writing, offering material for studying Japanese prescription collections and the transmission of Chinese medical knowledge. The dataset maps to 44 official images, including 39 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The AI-reviewed edition records 272 unresolved comparison items in the primary review. Full human collation is outstanding.",
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812522",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
-    "歷史方藥",
-    "Historical Prescriptions",
-    "漢文醫書",
-    "醫方抄本",
-    "古籍寫本",
-    "醫方彙抄",
-    "片假名",
-    "富士川文庫",
-    "Japanese medical history",
-    "literary Chinese",
-    "prescription manuscript",
-    "medical knowledge transmission",
-    "Japanese katakana",
-    "manuscript transcription",
-    "TEI",
-    "藥學",
-    "Pharmacy",
-    "處方",
-    "Prescriptions",
+    "漢文訓讀",
+    "Kanbun Kundoku",
     "日本醫學",
-    "Japanese medicine",
-    "Medical manuscripts",
+    "Japanese Medicine",
     "醫學寫本",
-    "Medical prescriptions",
-    "醫方",
-    "History of pharmacy",
-    "藥學史",
-    "Katakana"
+    "Medical Manuscripts",
+    "內科史",
+    "History of Internal Medicine",
+    "外科史",
+    "History of Surgery",
+    "歷史方藥",
+    "Historical Medicinal Prescriptions",
+    "醫方內外集",
+    "Ihō naigaishū",
+    "RB00001162"
   ],
-  "doi": "10.5281/zenodo.24531869",
-  "identifiers": [
+  "message": "請引用作品版本並附原圖位置。 Cite the edition and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24531868",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24531869",
+      "title": "醫方內外集（RB00001162） / Ihō naigaishū: Transcription Dataset",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/iho-naigai-shu",
+  "title": "醫方內外集(京都大學 RB00001162,寫本)轉錄 / Ihō naigaishū: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812522",
+  "version": "0.2.0"
 }
