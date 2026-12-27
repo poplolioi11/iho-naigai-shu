@@ -1,0 +1,17 @@
+{
+  "title": "醫方內外集",
+  "series": "10.5281/zenodo.24531868",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812522",
+  "source_zip_sha256": "529c4c719635cbe92c4d030a7b9dcf8c67003924d59d9ede1a67581c99ed1283",
+  "source_document_sha256": "a20a2aa85902f95d06429577b0924784f75cf2ca476de2a3377fb634bacd26a2",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 5,
+  "pending": 1,
+  "units": 807,
+  "pages": 44,
+  "characters": 6395
+}

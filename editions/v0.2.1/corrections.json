@@ -1,0 +1,152 @@
+{
+  "title": "醫方內外集",
+  "series": "10.5281/zenodo.24531868",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812522",
+  "source_zip_sha256": "529c4c719635cbe92c4d030a7b9dcf8c67003924d59d9ede1a67581c99ed1283",
+  "source_document_sha256": "a20a2aa85902f95d06429577b0924784f75cf2ca476de2a3377fb634bacd26a2",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c015",
+      "position": {
+        "old": [
+          1,
+          2
+        ],
+        "new": [
+          1,
+          2
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "莢",
+      "after": "桒",
+      "alternative": null,
+      "evidence": "真下單字頂十、中有分叉橫筆、底木，保留桒形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c015",
+      "position": {
+        "old": [
+          2,
+          3
+        ],
+        "new": [
+          2,
+          3
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "丸",
+      "after": "丸",
+      "alternative": "瓜",
+      "evidence": "ノ上可辨撇和弧鉤，內部兩豎缺少可確定瓜形的折點。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c016",
+      "position": {
+        "old": [
+          1,
+          2
+        ],
+        "new": [
+          1,
+          2
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "皂",
+      "after": "鼻",
+      "alternative": null,
+      "evidence": "右下字上自、中田、下兩腳均可見，合鼻。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C004",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c016",
+      "position": {
+        "old": [
+          2,
+          3
+        ],
+        "new": [
+          2,
+          3
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "莢",
+      "after": "茸",
+      "alternative": null,
+      "evidence": "鼻下艸頭，底部兩豎夾橫且右豎下伸，成耳形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C005",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c016",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "癰",
+      "after": "痛",
+      "alternative": null,
+      "evidence": "貼下疒內一件，上折下有用形框，符合痛。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C006",
+      "source_image_sha256": "51348796c8459538ca64f067eba654433961cf22a92bbeb431b97b98b1e47799",
+      "page": 26,
+      "unit": "p026-c016",
+      "position": {
+        "old": [
+          11,
+          12
+        ],
+        "new": [
+          11,
+          12
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "治",
+      "after": "落",
+      "alternative": null,
+      "evidence": "字首有另起的艸形，左水右各，接在疒字之下。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
